@@ -31,10 +31,10 @@ Here are a few projects I’ve worked on or am building:
 
 ## 📜 Certifications & Learning
 
-- Web Development – 3-month certified summer program  
-- Robotics & Arduino – 4-month certified training  
-- English Proficiency – 11 years (private school)  
-- German A2 – Completed 8-month university training  
+- Web Development   
+- Robotics & Arduino 
+- English Proficiency 
+- German A2 – Completed 
 - Basic Medical Aid – Theoretical knowledge for emergency response
 
 ---
